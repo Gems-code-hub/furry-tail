@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery — Furry Tail</title>
+<meta name="description" content="Photos and videos of Kenny and Cosmo — browse by category, search, and watch behind-the-scenes clips." />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><path fill=%22%23f5f4f0%22 d=%22M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loader-paw"><svg viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg></div>
+  <div class="loader-label">Warming up the sunbeam...</div>
+</div>
+
+<header class="site-nav">
+  <nav class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="paw-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+      Furry Tail
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="chat.html" class="nav-cta">Chat with Us</a></li>
+    </ul>
+    <div class="util-row">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.5 5.5 0 0 1-7.54-7.54C13.08 3.04 12.54 3 12 3z"/></svg></button>
+      <button class="icon-btn" id="music-toggle" aria-label="Toggle ambient purring" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm10-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg></button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top:60px;">
+    <div class="section-head reveal">
+      <p class="eyebrow">Gallery</p>
+      <h2>Photographic evidence of two very different cats.</h2>
+      <p style="margin-top:10px;">Drop new files into <code>/gallery/photos</code> or <code>/gallery/videos</code> and they'll show up here automatically — name them <code>kenny-*</code>, <code>cosmo-*</code>, or anything else for "together".</p>
+    </div>
+
+    <div class="gallery-controls reveal">
+      <div class="filter-row">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="kenny">Kenny</button>
+        <button class="filter-chip" data-filter="cosmo">Cosmo</button>
+        <button class="filter-chip" data-filter="together">Together</button>
+      </div>
+      <input type="search" class="search-input" id="gallery-search" placeholder="Search photos by filename..." />
+    </div>
+
+    <div class="masonry" id="photo-grid"></div>
+
+    <div class="empty-state reveal in" id="photo-empty" style="display:none;">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 15l4-4 4 4 4-6 4 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      <h3>No photos here yet</h3>
+      <p>Add files to <code>/gallery/photos</code> and refresh — this gallery loads automatically.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="video-section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Video gallery</p>
+      <h2>Kenny and Cosmo, in motion.</h2>
+    </div>
+    <div class="grid-3" id="video-grid"></div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  <img id="lightbox-img" src="" alt="Enlarged photo" />
+</div>
+
+<footer class="site-footer wrap">
+  <div class="footer-top">
+    <div class="brand">
+      <svg class="paw-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+      Furry Tail
+    </div>
+    <div class="social-row">
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.2-3.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.2.3-2 2-2h2V2h-3c-3 0-4.5 1.7-4.5 4.7V10H7v4h2.5v8H13z"/></svg></a>
+      <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Furry Tail. All rights reserved.</span>
+    <span>Made with reluctant tolerance by Kenny and boundless enthusiasm by Cosmo.</span>
+  </div>
+</footer>
+
+<button id="back-to-top" class="glass" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
+
+<script src="/js/main.js"></script>
+<script src="/js/gallery.js"></script>
+</body>
+</html>

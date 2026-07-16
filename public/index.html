@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Furry Tail — Kenny & Cosmo</title>
+<meta name="description" content="Furry Tail is the official home of Kenny and Cosmo, two Persian cats with two completely different personalities. Meet them, browse the gallery, and chat with them live." />
+<meta name="theme-color" content="#0a0a0a" />
+<meta property="og:title" content="Furry Tail — Two Persian Cats. Two Completely Different Personalities." />
+<meta property="og:description" content="Meet Kenny (grumpy, sarcastic, majestic) and Cosmo (sweet, playful, curious). Browse the gallery and chat with them live." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><path fill=%22%23f5f4f0%22 d=%22M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loader-paw">
+    <svg viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+  </div>
+  <div class="loader-label">Warming up the sunbeam...</div>
+</div>
+
+<header class="site-nav">
+  <nav class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="paw-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+      Furry Tail
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="chat.html" class="nav-cta">Chat with Us</a></li>
+    </ul>
+    <div class="util-row">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.5 5.5 0 0 1-7.54-7.54C13.08 3.04 12.54 3 12 3z"/></svg>
+      </button>
+      <button class="icon-btn" id="music-toggle" aria-label="Toggle ambient purring" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm10-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div>
+      <p class="eyebrow">Two Persian Cats. Two Completely Different Personalities.</p>
+      <h1 class="hero-title">Furry&nbsp;Taily</h1>
+      <p class="hero-sub">One is majestic, grumpy, and thinks you exist to serve him. The other thinks you're the best friend he's ever had. Both of them will be right.</p>
+      <div class="hero-actions">
+        <a href="chat.html" class="btn btn-primary">Chat with Us</a>
+        <a href="gallery.html" class="btn btn-ghost">Browse Gallery</a>
+        <a href="faq.html" class="btn btn-ghost">FAQ</a>
+      </div>
+    </div>
+
+    <div class="duel" aria-hidden="true">
+      <div class="duel-card kenny glass">
+        <svg class="cat-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+        <h3>Kenny</h3>
+        <p class="quote">"Obviously I know the answer. You're welcome."</p>
+      </div>
+      <div class="duel-card cosmo glass">
+        <svg class="cat-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+        <h3>Cosmo</h3>
+        <p class="quote">"Hi friend! I'm so happy you're here! Let's figure it out together!"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET THE CATS -->
+  <section class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Meet the household</p>
+      <h2>One nap away from ruling the world.</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card glass reveal">
+        <svg class="icon-mark" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <h3>Kenny — Black Persian</h3>
+        <p>Majestic, grumpy, and deeply unimpressed by whatever you're about to say. Loves sleeping. Pretends not to care. Cares more than he'll ever admit.</p>
+      </div>
+      <div class="card glass reveal">
+        <svg class="icon-mark" viewBox="0 0 24 24"><path d="M12 21c-4-3-9-6.5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-5 8-9 11z"/></svg>
+        <h3>Cosmo — Silver Tabby Persian</h3>
+        <p>Sweet, curious, and convinced you're the highlight of his day. Loves cuddles, loves everyone, and will encourage you through absolutely anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="wrap">
+    <div class="glass card reveal" style="padding:44px;">
+      <div class="stats">
+        <div>
+          <div class="stat-num"><span data-count="9847">0</span></div>
+          <div class="stat-label">Naps taken (Kenny)</div>
+        </div>
+        <div>
+          <div class="stat-num"><span data-count="6213">0</span></div>
+          <div class="stat-label">Cuddles given (Cosmo)</div>
+        </div>
+        <div>
+          <div class="stat-num"><span data-count="2">0</span></div>
+          <div class="stat-label">Personalities</div>
+        </div>
+        <div>
+          <div class="stat-num"><span data-count="1">0</span></div>
+          <div class="stat-label">Shared food bowl (disputed)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap">
+    <div class="glass card reveal" style="padding:54px; text-align:center;">
+      <p class="eyebrow">The main event</p>
+      <h2 style="margin-top:10px;">Talk to Kenny, Cosmo, or both at once.</h2>
+      <p style="margin:16px auto 26px; max-width:52ch;">Pick a personality and start typing. Kenny will be dry about it. Cosmo will be thrilled.</p>
+      <a href="chat.html" class="btn btn-primary">Start Chatting</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-top">
+    <div class="brand">
+      <svg class="paw-mark" viewBox="0 0 64 64"><path d="M14 8 22 24 30 10 32 26 34 10 42 24 50 8 46 30c8 6 10 16 4 24-8 10-24 12-34 2-8-8-8-20 0-28l-2-20z"/></svg>
+      Furry Tail
+    </div>
+    <div class="social-row">
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.2-3.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+      </a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.2.3-2 2-2h2V2h-3c-3 0-4.5 1.7-4.5 4.7V10H7v4h2.5v8H13z"/></svg>
+      </a>
+      <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Furry Tail. All rights reserved.</span>
+    <span>Made with reluctant tolerance by Kenny and boundless enthusiasm by Cosmo.</span>
+  </div>
+</footer>
+
+<button id="back-to-top" class="glass" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg>
+</button>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
